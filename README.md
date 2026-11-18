@@ -1,25 +1,25 @@
-# Hello, I'm Gabriela Silva 👋
+# Olá, sou Gabriela Silva 👋
 
-🎓 **Computer Science Student | Software Development**
+🎓 **Estudante de Ciência da Computação | Desenvolvimento de Software**
 
-I'm a Computer Science student passionate about technology and continuous learning. I'm currently building new projects, strengthening my programming skills and exploring backend development with C# and .NET.
+Sou estudante de Ciência da Computação, apaixonada por tecnologia e aprendizado contínuo. Atualmente, estou desenvolvendo novos projetos, aprimorando minhas habilidades em programação e explorando o desenvolvimento back-end com C# e .NET.
 
-## 💻 Technologies
+## 💻 Tecnologias
 
 `C#` • `.NET` • `Java` • `JavaScript` • `Node.js` • `Python` • `MySQL`
 
-## 🌱 Currently Learning
+## 🌱 Atualmente Aprendendo
 
-Currently learning more about **backend development**, exploring new technologies and putting my knowledge into practice through personal projects.
+Atualmente, estou aprofundando meus conhecimentos em **desenvolvimento back-end**, explorando novas tecnologias e colocando meus conhecimentos em prática por meio de projetos pessoais.
 
-## ✨ About Me
+## ✨ Sobre Mim
 
-* 🎓 Computer Science student at **Unisagrado**
-* 💡 Passionate about technology and programming
-* 🚀 Always learning and building new projects
+* 🎓 Estudante de Ciência da Computação na **Unisagrado**
+* 💡 Apaixonada por tecnologia e programação
+* 🚀 Sempre aprendendo e desenvolvendo novos projetos
 
-## 🔗 Connect with me
+## 🔗 Conecte-se Comigo
 
 <a href="https://www.linkedin.com/in/vigabies/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
