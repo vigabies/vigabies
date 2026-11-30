@@ -24,11 +24,6 @@ I'm deepening my knowledge of **back-end development**, exploring new technologi
 * 💡 Passionate about technology and programming
 * 🚀 Always learning and building new projects
 
-## 📌 Featured Projects
-
-<!-- REPOS:START -->
-<!-- REPOS:END -->
-
 ## 🔗 Connect With Me
 
 <a href="https://www.linkedin.com/in/vigabies/" target="_blank">
