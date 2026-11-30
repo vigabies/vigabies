@@ -1,4 +1,10 @@
- # Olá, sou Gabriela Silva 👋
+<div align="center">
+
+[🇺🇸 English](README.en.md) | 🇧🇷 **Português**
+
+</div>
+
+# Olá, sou Gabriela Silva 👋
 
 🎓 **Estudante de Ciência da Computação | Desenvolvimento de Software**
 
@@ -6,17 +12,22 @@ Sou estudante de Ciência da Computação, apaixonada por tecnologia e aprendiza
 
 ## 💻 Tecnologias
 
-C# • .NET • Java • JavaScript • Node.js • Python • MySQL
+`C#` • `.NET` • `Java` • `JavaScript` • `Node.js` • `Python` • `MySQL`
 
 ## 🌱 Atualmente Aprendendo
 
-Atualmente, estou aprofundando meus conhecimentos em **desenvolvimento back-end**, explorando novas tecnologias e colocando meus conhecimentos em prática por meio de projetos pessoais.
+Estou aprofundando meus conhecimentos em **desenvolvimento back-end**, explorando novas tecnologias e colocando meus conhecimentos em prática por meio de projetos pessoais.
 
 ## ✨ Sobre Mim
 
-🎓 Estudante de Ciência da Computação na **Unisagrado**
-💡 Apaixonada por tecnologia e programação
-🚀 Sempre aprendendo e desenvolvendo novos projetos
+* 🎓 Estudante de Ciência da Computação na **Unisagrado**
+* 💡 Apaixonada por tecnologia e programação
+* 🚀 Sempre aprendendo e desenvolvendo novos projetos
+
+## 📌 Repositórios Recentes
+
+<!-- REPOS:START -->
+<!-- REPOS:END -->
 
 ## 🔗 Conecte-se Comigo
 
