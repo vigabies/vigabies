@@ -24,7 +24,7 @@ I'm deepening my knowledge of **back-end development**, exploring new technologi
 * 💡 Passionate about technology and programming
 * 🚀 Always learning and building new projects
 
-## 📌 Latest Repositories
+## 📌 Featured Projects
 
 <!-- REPOS:START -->
 <!-- REPOS:END -->

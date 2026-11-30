@@ -24,7 +24,7 @@ Estou aprofundando meus conhecimentos em **desenvolvimento back-end**, explorand
 * 💡 Apaixonada por tecnologia e programação
 * 🚀 Sempre aprendendo e desenvolvendo novos projetos
 
-## 📌 Repositórios Recentes
+## 📌 Projetos em Destaque
 
 <!-- REPOS:START -->
 <!-- REPOS:END -->
